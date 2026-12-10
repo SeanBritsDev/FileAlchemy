@@ -1,13 +1,22 @@
+/* Loaded before the app's stylesheets.
+   Deliberately does NOT set any colour: the background is owned by
+   --surface-base in ui/styles/tokens.css, and duplicating it here created two
+   sources of truth for one value, where the literal quietly won over the token. */
+
+html,
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+html {
+  scroll-behavior: smooth;
+  /* Sticky header height plus breathing room, so in-page anchors are not
+     hidden underneath it. */
+  scroll-padding-top: 84px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }

@@ -7,6 +7,8 @@
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.3.2",
     "@testing-library/user-event": "^13.5.0",
+    "mp4-muxer": "^5.2.2",
+    "mp4box": "^2.4.1",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
     "react-scripts": "5.0.1",
@@ -16,13 +18,23 @@
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "test:core": "node --test \"prototypes/**/*.test.mjs\"",
+    "bench": "node prototypes/bench.mjs",
+    "bench:drops": "node prototypes/bench-drops.mjs",
+    "icons": "node prototypes/make-icons.mjs"
   },
   "eslintConfig": {
     "extends": [
       "react-app",
       "react-app/jest"
-    ]
+    ],
+    "env": {
+      "browser": true,
+      "worker": true,
+      "es2021": true,
+      "node": true
+    }
   },
   "browserslist": {
     "production": [

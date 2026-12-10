@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <title>File Alchemy</title>
+  <!--
+    The mark is the product in miniature: a document whose lower half has
+    dissolved into a grid of data cells, coloured with the four symbols the
+    codec actually encodes with (black, blue, white, red).
+
+    Drawn on a rounded tile rather than as a bare glyph, because a bare outline
+    disappears against browser chrome at 16px. The tile also lets the light and
+    dark variants share one silhouette.
+  -->
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0b0b0d" />
+    </linearGradient>
+  </defs>
+
+  <rect width="32" height="32" rx="7" fill="url(#tile)" />
+
+  <!-- Document outline: top-left corner intact, bottom-right dissolving. -->
+  <path
+    d="M8.5 6.5h8l4 4v3"
+    fill="none"
+    stroke="#e2e8f0"
+    stroke-width="1.8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M8.5 6.5v15a2.5 2.5 0 0 0 2.5 2.5h2"
+    fill="none"
+    stroke="#e2e8f0"
+    stroke-width="1.8"
+    stroke-linecap="round"
+    opacity="0.55"
+  />
+
+  <!-- The four encoding symbols, as a 2x2 cell grid. -->
+  <rect x="15.5" y="15.5" width="6" height="6" rx="1.2" fill="#2563eb" />
+  <rect x="22.5" y="15.5" width="6" height="6" rx="1.2" fill="#f8fafc" />
+  <rect x="15.5" y="22.5" width="6" height="6" rx="1.2" fill="#ef4444" />
+  <rect x="22.5" y="22.5" width="6" height="6" rx="1.2" fill="#475569" />
+</svg>
